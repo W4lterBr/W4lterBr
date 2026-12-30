@@ -13,11 +13,11 @@ export const site = {
   // Contato. Campo vazio não aparece no site.
   contact: {
     email: 'waltermanoel17@gmail.com',
-    whatsapp: '', // só dígitos, com DDI e DDD, ex.: 5567999990000
+    whatsapp: '5567992509407', // só dígitos, com DDI e DDD, ex.: 5567999990000
     instagram: 'https://www.instagram.com/walter_manoel_/',
     linkedin: '',
     github: 'https://github.com/W4lterBr',
-    cv: '', // URL do currículo em PDF ou página
+    cv: 'https://waltermanoel.netlify.app/curriculo-walter-manoel.pdf', // URL do currículo em PDF ou página
   },
 
   // Player de música (barra do topo e tela de bloqueio).
