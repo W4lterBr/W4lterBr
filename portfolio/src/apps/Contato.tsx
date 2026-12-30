@@ -28,7 +28,7 @@ export function Contato() {
 
   const copy = async (ch: Channel) => {
     try {
-      await navigator.clipboard.writeText(ch.text)
+      await navigator.clipboard.writeText(ch.id === 'cv' ? ch.href : ch.text)
       setCopied(ch.id)
       window.setTimeout(() => setCopied(null), 1800)
     } catch {
